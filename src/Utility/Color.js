@@ -1,0 +1,9 @@
+export const PRIMARY_COLOR = '#00053c';
+export const WHITE='#fff';
+export const LIGHTGREY='#e6e6e6';
+export const SKYBLUE='#1877F2';
+export const RED='#ea4335';
+export const YELLOW='#ffffff33';
+export const LIGHTYELLOW='#ffffffaa';
+export const DARKGREY='#cccccc';
+export const SKYDARKBLUE='#0089dd';
